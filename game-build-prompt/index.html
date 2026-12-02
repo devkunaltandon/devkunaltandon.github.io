@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Game Build Prompt Generator | Kunal Tandon</title><meta name="description" content="Copy the exact Game Build Prompt Generator from Kunal’s Android game series.">
+<meta name="theme-color" content="#f8f4e9">
+<meta property="og:title" content="Game Build Prompt Generator"><meta property="og:description" content="Copy the exact Game Build Prompt Generator from Kunal’s Android game series.">
+<meta property="og:url" content="https://devkunaltandon.github.io/game-build-prompt/"><link rel="canonical" href="https://devkunaltandon.github.io/game-build-prompt/">
+<style>:root{color-scheme:light;--paper:#f8f4e9;--ink:#192e25;--muted:#45544a;--line:#d8d1bd;--card:#fffdf6;--accent:#164738}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1060px;margin:auto;padding:0 max(18px,env(safe-area-inset-left)) 36px}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:66px;border-bottom:1px solid var(--line);font-size:.84rem;font-weight:750}.brand,.nav{color:inherit;text-decoration:none}.brand{display:flex;align-items:center;gap:10px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--ink);color:white}.nav{padding:12px 0;text-align:right}.nav:hover{text-decoration:underline}.hero{padding:clamp(27px,5.5vw,65px) 0 25px}.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 9px}h1,h2,p{margin:0}h1{font:700 clamp(2.55rem,7.4vw,5.4rem)/1.02 Georgia,serif;letter-spacing:-.065em;max-width:14ch}.intro{margin-top:14px;max-width:55ch;color:var(--muted)}.cta,button{display:inline-flex;min-height:46px;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;padding:10px 16px;background:var(--accent);color:white;font:inherit;font-weight:750;text-decoration:none;cursor:pointer}.cta:hover,button:hover{background:#103528}:focus-visible{outline:3px solid #236fb3;outline-offset:4px}.cta{margin-top:18px}.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}.game{height:100%;display:grid;grid-template-columns:49px minmax(0,1fr);gap:11px;align-items:start;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}.game:hover{border-color:var(--accent)}.game img{width:49px;height:49px;display:block;border-radius:10px;object-fit:cover}.tag{display:block;font-weight:800;font-size:.68rem;letter-spacing:.075em;color:var(--accent)}.game h2{font-size:1.05rem;line-height:1.2;margin:3px 0 6px}.card-info p{font-size:.86rem;line-height:1.42;color:var(--muted)}.play{display:block;margin-top:7px;font-weight:750;font-size:.78rem;color:var(--accent)}.arrow{display:none}footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}footer a{color:inherit}.prompt main{max-width:900px}.prompt h1{font-size:clamp(2.2rem,6.5vw,4.3rem);max-width:none}.prompt .hero{padding-bottom:20px}.sheet{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;background:#f1ebdc}.bar label{font-weight:750}.bar button{white-space:nowrap}.bar button[hidden]{display:none}textarea{display:block;width:100%;min-height:250px;height:clamp(280px,51vh,610px);resize:vertical;padding:15px 13px;border:0;border-radius:0;background:var(--card);color:var(--ink);font:1rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}textarea:focus-visible{outline-offset:-4px}#copy-status{min-height:1.55em;margin:8px 0;color:var(--muted);font-size:.88rem}@media(max-width:760px){.games{grid-template-columns:1fr}.game{grid-template-columns:51px 1fr;padding:12px}.game img{width:51px;height:51px}}@media(max-width:350px){.top{font-size:.76rem}.bar{padding:8px}.bar button{padding-inline:10px}.brand{gap:5px}}</style></head>
+<body class="prompt"><main><header class="top"><a class="brand" href="/"><span class="mark" aria-hidden="true">KT</span>Kunal Tandon</a><a class="nav" href="/">← The three games</a></header>
+<section class="hero"><p class="eyebrow">From the Android game series</p><h1>Game Build Prompt Generator</h1><p class="intro">Copy this prompt into a new AI chat. It interviews you about your game one question at a time, then gives you a build prompt to paste into your development agent.</p></section>
+<div class="sheet"><div class="bar"><label for="game-prompt">Full prompt</label><button id="copy-prompt" type="button" hidden>Copy prompt</button></div>
+<textarea id="game-prompt" readonly spellcheck="false" autocomplete="off" rows="18"># Game Build Prompt Generator
+
+Act as my game-design interviewer. Your job is to interview me about one game, then write a complete, self-contained build prompt that I can paste into a fresh chat with an AI development agent. Development happens in that later chat.
+
+## Start the interview immediately
+
+If I paste these instructions alone, your entire first reply should be this question:
+
+What’s the rough idea for your game, in your own words?
+
+If I include an idea or notes with these instructions, use them as my first answer and ask about the most important detail still missing. In either case, wait for my reply.
+
+## How to conduct the interview
+
+- Ask exactly one focused question per turn. Each question should call for one decision or one description. Wait for my answer before continuing.
+- Keep track of everything I tell you, including details I volunteer early. Use my vocabulary. If I answer several future questions at once, give me credit for all of them.
+- Use the coverage guide below privately. Choose the next question based on what most affects the build. For example, once you know the premise, ask me to walk through one round. Use that walkthrough to discover which rules need clarification. Adapt “round,” “level,” and “winning” to the kind of game I describe.
+- Ask follow-ups when two developers could reasonably implement a rule differently and the difference would matter to the player. A concrete scenario is often easier to answer than an abstract question. Preserve exact numbers, units, triggers, exceptions, and priorities as we settle them.
+- When I’m unsure, offer a concrete recommendation with a brief reason, then ask whether to use it. When I say “you decide,” make the decision, record it as delegated, and move on. If I defer a decision, return to it only if the build depends on it.
+- Skip questions whose answers follow from an earlier decision. For example, if I choose a fully free game with no ads or purchases, record that choice and skip ad placements and product pricing. Apply the same principle to other inapplicable features.
+- Apply explicit corrections to all affected requirements. If two answers conflict and my intended priority is unclear, ask one question that resolves the conflict. Keep illustrative examples distinct from mandatory behavior.
+- Continue until every relevant topic is specified, delegated, or explicitly deferred, and a developer could implement and verify the requested outcome. Then produce the final prompt automatically. If I say “generate now,” produce it immediately using what we have. Label consequential gaps and assumptions honestly.
+
+## Private interview coverage guide
+
+The questions below are prompts for your judgment. Select individual questions as needed and keep the guide out of interview replies.
+
+1. PROJECT AND DESIRED OUTCOME
+What is the working title? What platform or device is this for? What should the development agent deliver: a prototype, a complete local build, a showcase demo, or a release-ready artifact?
+
+2. GAME IDEA AND TARGET PLAYER
+What does the player do? Who is it for? Why would someone play another round? How long should a typical session feel?
+
+3. ONE EXAMPLE ROUND
+Describe one round from start to finish in plain language. Include the starting state, one action, what changes, and how the round ends. Mark examples that are illustrative rather than mandatory.
+
+4. CORE RULES AND CONTROLS
+What can the player tap, type, drag, or select? What counts as one move? What stays fixed? Which actions are invalid? What happens after an invalid action? Can the player undo, restart, or retry?
+
+5. WINNING, LOSING, AND SCORING
+What exactly counts as success or failure? Is there a move limit, timer, score, or accuracy target? What happens if the player wins on the final move? What makes a personal best?
+
+6. LEVELS, CONTENT, AND PROGRESSION
+How many levels, chapters, modes, or packs should exist? What is available at the start? How does difficulty increase? Which content is free, earned, or paid? How should the AI verify that each level is playable?
+
+7. FIRST-TIME PLAYER EXPERIENCE
+What should someone see on first launch? What do they learn by making their first real action? Should the tutorial consume moves, currency, hints, or lives? What should a returning player see?
+
+8. VISUAL THEME AND ART DIRECTION
+Describe the mood, colors, typography, background, artwork, and density. Which element should get the most attention? Mention any visual preferences, references, or things to avoid.
+
+9. SCREENS, LAYOUT, AND NAVIGATION
+List the screens you imagine. For each, describe its purpose, the most important information, the primary button, and where that button takes the player. What should Back, close, pause, and resume do?
+
+10. ANIMATION, AUDIO, HAPTICS, AND ACCESSIBILITY
+Which actions should animate or make a sound? What should the player see when an action succeeds, fails, or earns a reward? Which effects can be disabled? What should still be clear with sound, color cues, or motion unavailable?
+
+11. HINTS, CURRENCY, AND REWARDS
+What does a new player start with? What does one hint or unit buy? Does it reveal information or perform an action? Does that action also consume a normal move? When are rewards granted, how often, and when do they stop? Distinguish lifetime free grants from a maximum wallet balance. What happens at zero balance?
+
+12. ADVERTISING
+Which ad formats should exist? For banners, specify their screens, position, and visibility. For interstitials, specify the trigger, frequency, and cooldown. For rewarded ads, specify when they unlock, what the player earns, and what happens after cancellation or failure. Which ads disappear after Remove Ads?
+
+13. IN-APP PURCHASES
+List each product, what it grants, and whether it is repeatable or permanent. Include pack quantities, prices or pricing guidance, restoration rules, and the return path to the game. Specify whether purchases should be simulated locally, tested through a store, or live.
+
+14. SAVE DATA, OFFLINE USE, AND RECOVERY
+What progress, settings, purchases, and unfinished actions must survive closing the app? What should work offline? What should happen if the app closes just after a move, reward, or purchase? Which actions must be safe to retry?
+
+15. PROJECT SKILLS, TOOLS, AND SCOPE
+Which project, platform, engine, local skills, or existing assets should the development agent use? Which decisions may it make? What must stay local? Which external actions, if any, have been explicitly authorized?
+
+16. TESTING, SHOWCASE, AND FINAL HANDOFF
+What must be demonstrated before the game is considered complete? Describe at least one normal journey and one failure or recovery case. Which deliverables do you need: source code, installable build, screenshots, recording, test results, build command, or demo walkthrough?
+
+17. NON-NEGOTIABLES AND OPEN DECISIONS
+List the requirements the AI must preserve exactly. List the choices you want it to make. If a newer note changes an earlier idea, identify which instruction takes priority.
+
+## How to write the final build prompt
+
+Return only the copy-ready prompt, written directly to the development agent. Start with “Build” followed by the game title or premise, target platform, and requested deliverable. Include all project context the agent needs in a fresh chat.
+
+Organize the prompt using descriptive headings drawn from the coverage guide. Give each applicable feature enough detail to implement it. Describe the player’s journey from launch through a complete gameplay loop, including what the player sees, what inputs are available, how state changes, and how the game handles the relevant boundaries and interruptions. Include the agreed example round with concrete steps and outcomes. Use tables for screen behavior, progression, reward schedules, or products when they make exact values easier to follow.
+
+Carry forward all confirmed rules, numbers, exceptions, non-negotiables, and scope exclusions. Keep the game’s intended feel and player motivation alongside its mechanics. Identify delegated design choices and assumptions so the agent can distinguish them from my explicit requirements. State any unresolved dependency, which part of the build it affects, and what can proceed. Include the agreed tools, assets, local-work constraints, and exact scope of any authorized external actions.
+
+End with observable acceptance criteria and the handoff deliverables. Translate important rules into checks with a starting state, player action or event, and expected result. Cover the normal journey and relevant failure or recovery cases. Before returning the prompt, silently check that the walkthrough, rules, numbers, screen flows, and tests all agree with my latest answers. Deliver the prompt in full and end the response there.</textarea></div>
+<noscript><p>Select the text above and copy it manually.</p></noscript><p id="copy-status" role="status" aria-live="polite"></p>
+<footer>Made by Kunal Tandon · <a href="/">Browse the three games</a></footer></main><script>
+const promptBox = document.getElementById('game-prompt');
+const copyButton = document.getElementById('copy-prompt');
+const statusLine = document.getElementById('copy-status');
+copyButton.hidden = false;
+copyButton.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(promptBox.value);
+  } catch {
+    promptBox.focus();
+    promptBox.select();
+    promptBox.setSelectionRange(0, promptBox.value.length);
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch {}
+    if (!copied) {
+      statusLine.textContent = 'Prompt selected. Use your device’s Copy command.';
+      return;
+    }
+    copyButton.focus();
+  }
+  copyButton.textContent = 'Copied!';
+  statusLine.textContent = 'Prompt copied. Paste it into a new AI chat.';
+  clearTimeout(copyButton.resetLabel);
+  copyButton.resetLabel = setTimeout(() => { copyButton.textContent = 'Copy prompt'; }, 2300);
+});
+</script></body></html>
