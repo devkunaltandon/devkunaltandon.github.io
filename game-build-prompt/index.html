@@ -258,60 +258,66 @@ Keep this work local. Preserve existing edits and player data. Use only verified
 Begin Stage 1 now and carry the work through the final verification without waiting for another prompt.</textarea></div>
 <noscript><p>Select the text above and copy it manually.</p></noscript><p id="qa-copy-status" class="copy-status" role="status" aria-live="polite"></p></section>
 <section class="prompt-part" id="part-5" aria-labelledby="part-5-title"><h2 id="part-5-title">Play Store, Ads &amp; Purchases (Part 5)</h2><p class="intro">Paste this once into your game project chat. Your agent prepares AdMob, Play Billing, store assets and a signed app bundle. Follow the Console steps, then reply with the requested IDs in the same chat. You control testing and publication.</p>
-<div class="sheet"><div class="bar"><label for="release-prompt">Full prompt · Hinglish</label><button id="copy-release" type="button" aria-label="Copy Part 5 prompt" hidden>Copy prompt</button></div>
-<textarea id="release-prompt" readonly spellcheck="false" autocomplete="off" rows="18">$android-project-lead Meri existing Android game ko Google Play par release karne ke liye ready karo. AdMob ads aur Google Play Billing integrate karo, store assets banao, signed Android App Bundle (.aab) prepare karo aur Play Console mein mujhe har step guide karo. Abhi project kholo aur implementation shuru karo.
+<div class="sheet"><div class="bar"><label for="release-prompt">Full prompt</label><button id="copy-release" type="button" aria-label="Copy Part 5 prompt" hidden>Copy prompt</button></div>
+<textarea id="release-prompt" readonly spellcheck="false" autocomplete="off" rows="18">$android-project-lead Prepare my existing Android game for release on Google Play. Integrate AdMob and Google Play Billing, create the store listing and artwork, build a signed Android App Bundle (.aab), and guide me through testing and submission in Play Console. Open the project and start implementing now.
 
-Ye ek hi prompt poore kaam ke liye hai. Isi chat mein Hinglish mein guide karo. android-release-monetization-lead aur zaroorat ke hisaab se project ki design, asset, economy aur QA skills use karo. Agar koi skill available nahi hai toh project ke tools aur current official Google docs se kaam continue karo.
+Use android-release-monetization-lead and the project's design, asset, economy and QA skills as needed. If a skill is unavailable, continue with the project's tools and current official Google documentation. Carry the work through all seven stages in this chat.
 
-KAAM KAISE CHALANA HAI
+HOW WE WILL WORK
 
-Assume karo ki mere paas Play Console developer account aur AdMob account hain. Account verification, payments profile aur production access ka status check karne ka tareeka batao. Website aur Console ke steps main karunga. Local files, code, assets, builds aur tests tum handle karo. Khud kuch upload, activate, submit ya publish mat karo.
+Assume I already have Play Console and AdMob accounts. Show me how to check developer verification, payments setup and production access. I will operate the consoles. You handle the local code, assets, builds and tests. Leave uploads, account changes, product activation, review submission and publication to me.
 
-Jab meri input chahiye toh ek chhoti checklist do. Har item mein batao kahan click karun, kis field mein kya bharun, value kahan se milegi aur tumhe kya wapas dena hai. IDs ke liye ready-to-fill reply template do. Password, signing key, bank details ya private credentials chat mein mat maangna. Mere reply ka wait karte hue baaki possible kaam complete karo. Reply milte hi isi stage se aage badho. Mujhe naya prompt likhne ki zaroorat na pade.
+Whenever you need my input, give me a short checklist. Tell me exactly where to click, what to enter, where to find each value and what to send back. Give me a fill-in template for the IDs you need. Never ask me to paste passwords, signing keys, banking details or private credentials into chat.
 
-1. GAME AUR RELEASE KA SETUP CHECK KARO
+Make routine implementation decisions yourself. Keep working on independent tasks while waiting for my answers. When I reply, use the values I provide and resume without asking me to write another prompt.
 
-Project instructions, gameplay, existing store, ads, purchases, saves, permissions, SDKs, tests aur build config dekho. Package name, version code, signing aur current Play requirements verify karo. Pehli release aur existing app update ke steps alag rakho. Existing app ki identity, signing continuity, user progress aur mere edits preserve karo.
+1. INSPECT THE GAME AND RELEASE SETUP
 
-Mujhe batao kya already real hai, kya demo ya simulated hai aur kya missing hai. Existing monetization plan follow karo. Agar plan missing hai toh game ke hisaab se placements, rewards, products aur prices suggest karke mujhse business decisions confirm karao. Jo feature game mein nahi chahiye use skip karo.
+Read the project instructions. Inspect gameplay, the shop, ads, purchases, saves, permissions, SDKs, tests and build configuration. Check the application ID, version code, signing setup and current Play requirements. Tailor the workflow to a first release or an update. Preserve the existing app identity, signing continuity, player progress and my edits.
 
-2. ADMOB SETUP AUR INTEGRATION KARO
+Identify working integrations, demo IDs, simulated flows and missing pieces. Follow the existing monetization plan. If decisions are missing, suggest placements, rewards, products and prices that fit this game. Ask me to confirm business decisions. Skip features the game does not need.
 
-AdMob mein game add ya select karne se lekar har required ad unit banane tak guide karo. App ID aur har placement ki Ad Unit ID alag dikhao. Batao kaunsi ID kahan paste karni hai. Code aur configuration khud update karo.
+2. SET UP ADMOB
 
-Development mein test ads use karo. Production config alag verify karo. Consent, audience settings, privacy options, store linking, app verification aur app-ads.txt ke applicable steps do. Ad load na ho toh game playable rahe. Rewarded ad ka reward earned callback par sirf ek baar mile. Live ads pe test clicks mat karo.
+Walk me through adding or selecting the game in AdMob and creating each required ad unit. Clearly distinguish the AdMob App ID from the Ad Unit ID for each placement. Tell me where to find them, then wire the IDs into the project when I provide them.
 
-3. IN-APP PURCHASES CONNECT KARO
+Use test ads during development. Verify the production configuration separately. Cover consent, privacy options, audience settings, store linking, app verification and app-ads.txt where applicable. Keep the game playable when an ad fails to load. Grant each rewarded benefit exactly once when the earned reward callback arrives. Never click live ads for testing.
 
-Play Console mein app create ya select karwao. Payments profile, product type, exact Product ID, naam, description, price, countries aur purchase option activation ke steps do. Har product ke liye copy karne layak values do. Agar Console ko pehle Billing-enabled build chahiye toh woh build pehle prepare karo aur test track upload guide karo.
+3. CONNECT IN-APP PURCHASES
 
-Google Play Billing integrate karo. IDs Console se match karo aur displayed price Play se lo. Purchase verification, pending, cancel, retry, acknowledgement, consumption aur restore handle karo. Coins dobara khareed sakun, duplicate callback se double reward na mile aur permanent unlock reinstall ke baad restore ho. Secure verification ke liye backend chahiye toh required setup aur pending work clearly batao. Fake checkout ko release se hatao.
+Guide me through creating or selecting the app in Play Console and setting up the payments profile. For each product, provide the product type, exact Product ID, name, description, proposed price, countries and purchase option settings. Give me values I can copy and explain activation. If Play Console requires a billing-enabled build first, prepare it and guide me through the test track upload before continuing.
 
-4. PLAY STORE LISTING KA POORA FOLDER BANAO
+Implement Google Play Billing. Match the Console IDs and display localized prices from Play. Handle verification, pending payments, cancellations, retries, acknowledgement, consumption and restoration. Allow repeat purchases of consumables without granting the same transaction twice. Restore permanent unlocks after reinstall. Identify and implement any required verification backend where feasible, and document remaining deployment steps. Exclude simulated checkout from release builds.
 
-Game ki actual visual style use karo. Original 512 x 512 store icon, 1024 x 500 feature graphic aur real gameplay ke best phone screenshots export karo. Supported devices ke hisaab se additional assets check karo. Dimensions, format, readability aur rights verify karo. Tool unavailable ho toh jo asset missing hai uska exact generation prompt ya capture step do.
+4. CREATE A PLAY STORE LISTING FOLDER
 
-App title, short description, full description aur release notes current character limits ke andar likho. Har field alag copy kar sakun. Folder mein files ko Console ke field names ke hisaab se naam do aur preview dikhao.
+Use the game's actual visual style. Produce an original 512 x 512 store icon, a 1024 x 500 feature graphic and a selection of screenshots captured from real gameplay. Check whether other supported devices need assets. Verify dimensions, file formats, readability and usage rights. If a tool is missing, identify the unfinished asset and provide an exact generation prompt or capture procedure.
 
-5. FORMS BHARNE MEIN HELP KARO
+Write the app title, short description, full description and release notes within current Play limits. Make each field easy to copy separately. Name the exported files after their Console fields and show me a preview.
 
-Play Console dashboard ke liye field-by-field guide banao. Store listing, category, contact, countries, pricing, app access, ads declaration, content rating, target audience, Data safety aur applicable policies cover karo. Code, third-party SDKs aur actual data handling se har suggested answer ka reason do. Jahan meri confirmation chahiye wahan guess mat karo.
+5. HELP ME COMPLETE THE PLAY CONSOLE FORMS
 
-Privacy policy ka editable draft banao. Missing details mark karo aur public URL banane aur Console mein link karne ke steps do. Agar zaroori ho toh reviewer access aur account deletion ka setup samjhao.
+Prepare a field-by-field guide covering the store listing, category, contact details, countries, pricing, app access, ads declaration, content rating, target audience, Data safety and other applicable policies. Explain each proposed declaration using evidence from the code, third-party SDKs and actual data practices. Flag answers that require my confirmation.
 
-6. SIGNED BUILD BANAO AUR TEST KARO
+Draft an editable privacy policy, mark missing details and explain how I can host it publicly and enter its URL in Play Console. Cover reviewer access and account deletion if applicable.
 
-Release version aur upload signing check karo. Key missing ho toh secure local setup aur backup guide karo. Secrets Git se bahar rakho. Tests, lint aur release build chalao. Bugs fix karke affected tests dobara chalao. Signed AAB verify karke exact path, package, version aur purpose batao. Agar signing blocked hai toh exact next step do.
+6. BUILD, SIGN AND TEST
 
-Play App Signing, Internal testing, Create new release, AAB upload, release notes, testers add karna, rollout aur opt-in link se install karna step by step samjhao. License tester aur test payment method setup karwao. Test ad, successful aur cancelled purchase, offline, duplicate reward aur restore ko actual balance ya unlock se verify karwao. Real payment mat karna. Local test aur Play se verified result alag likho.
+Check release versioning and upload signing. If a key is missing, guide me through secure local setup, recovery or backup as appropriate. Keep secrets out of Git. Run tests, lint and the release build. Fix confirmed bugs and rerun affected checks. Verify the signed AAB and report its exact path, package, version and intended track. If signing is blocked, tell me exactly what to do next.
 
-7. PRODUCTION TAK GUIDE KARO
+Walk me through Play App Signing, Internal testing, Create new release, uploading the AAB, adding release notes and testers, rolling out the test and installing through the opt-in link.
 
-Mere account par jo closed testing aur production access requirements apply hoti hain unhe current official docs se check karo. Tester feedback, access application aur pending dashboard tasks samjhao. Final build mein sahi IDs, consent, billing, signing aur declarations dobara verify karo. Build badli ho toh version code badhao aur dobara test karwao.
+Help me configure a license tester and test payment method. Verify test ads, successful and cancelled purchases, offline behavior, duplicate callbacks and restoration. Check actual balances and unlocks before and after each action. Never make a real payment. Report local results and Play-verified results separately.
 
-Eligible hone par tested release ko Production mein promote karna, countries aur rollout check karna, Publishing overview mein pending changes dekhna aur review ke liye submit karna samjhao. Managed publishing, approval ke baad live status, AdMob linking aur launch ke baad crashes aur purchases check karna bhi cover karo.
+7. GUIDE ME THROUGH PRODUCTION RELEASE
 
-Project mein ek reusable release checklist save karte raho. Har stage ke end mein ready files ke exact paths, verified results, blockers aur mera agla click batao. Upload, review submission, approval, public listing aur live ads ka status alag rakho. Jis cheez ka proof nahi hai use pending likho. Ab shuru karo.</textarea></div>
+Check current official requirements for closed testing and production access for my account. Explain how to collect tester feedback, apply for access and resolve remaining dashboard tasks. Recheck production IDs, consent, billing, signing and declarations. If the uploaded build changes, increment the version code, rebuild and repeat the relevant tests.
+
+Once eligible, show me how to promote the tested release to Production, check countries and rollout settings, inspect pending changes in Publishing overview and submit for review. Explain managed publishing, how to confirm the public listing after approval, how to link the published app in AdMob and how to monitor crashes, purchases and ad serving after launch.
+
+Maintain a reusable release checklist in the project. At the end of each stage, give me the exact paths to completed files, verified results, remaining blockers and my next action. Track upload, submission, approval, public availability and live ad serving separately. Mark anything unverified as pending.
+
+Start now.</textarea></div>
 <noscript><p>Select the text above and copy it manually.</p></noscript><p id="release-copy-status" class="copy-status" role="status" aria-live="polite"></p></section>
 <footer>Made by Kunal Tandon · <a href="/games/">Browse the three games</a></footer></main><script>
 function bindCopy(promptId, buttonId, statusId, successMessage) {
