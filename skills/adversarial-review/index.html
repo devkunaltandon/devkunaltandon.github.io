@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="hi-Latn">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adversarial PR Review Skill | Think with Kunal</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f8f4e9; color: #192e25; font: 1rem/1.6 system-ui, sans-serif; }
+  main { max-width: 42rem; margin: auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font: bold clamp(2.4rem,8vw,4rem)/1.05 Georgia,serif; }
+  h2 { margin: 2rem 0 .5rem; font-size: 1.22rem; }
+  a { color: #164738; }
+  .download { display: inline-block; background: #164738; color: white; padding: .7rem 1rem; border-radius: .55rem; font-weight: bold; }
+  code { overflow-wrap: anywhere; }
+  blockquote { background: #fffdf6; margin: .5rem 0; border-left: 3px solid #164738; padding: 1rem; }
+</style>
+<main>
+  <a href="/links/">← Bio links par wapas jao</a>
+  <h1>Adversarial PR Review</h1>
+  <p>Ek hi PR ko paanch angles se dekho. Security reviewer permissions check karta hai, reliability reviewer retries dekhta hai, aur baaki teen performance, tests aur existing callers par focus karte hain.</p>
+  <a class="download" href="./SKILL.md" download="SKILL.md">Skill download karo</a>
+  <h2>Apne project mein kaise use karein?</h2>
+  <ol>
+    <li>Repo ke andar Claude Code ke liye <code>.claude/skills/adversarial-review/</code> ya Codex ke liye <code>.agents/skills/adversarial-review/</code> folder banao.</li>
+    <li>Downloaded <code>SKILL.md</code> us folder mein rakho. Usi repo mein ek fresh chat kholo.</li>
+    <li>Neeche wale prompt mein apna PR link aur change ka goal daalo. Agar chat PR access na kar paaye toh diff paste kar do.</li>
+  </ol>
+  <blockquote>Adversarial-review skill use karke ye PR review karo. PR link [link]. Is change ka goal hai [expected behaviour]. Har confirmed issue ke saath file, line aur woh case batao jahan code tootega.</blockquote>
+  <p>Parallel sub-agents available hon toh har reviewer ek angle leta hai. Single-agent setup mein wahi paanch checks ek agent karta hai.</p>
+</main>
+</html>
