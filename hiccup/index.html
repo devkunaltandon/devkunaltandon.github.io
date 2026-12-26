@@ -4,124 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Download Hiccup for Mac | Think with Kunal</title>
-<meta name="description" content="Download Hiccup and follow the macOS installation and first-launch instructions.">
-<meta name="theme-color" content="#18263b">
-<meta property="og:title" content="Download Hiccup for Mac">
-<meta property="og:description" content="The free, open-source menu-bar app, with a step-by-step installation guide.">
+<meta name="description" content="Hiccup makes supported video calls glitch on purpose. Free, open source Mac menu bar app, with installation and first-launch instructions.">
+<meta name="theme-color" content="#ff9ccf">
+<meta property="og:title" content="Hiccup for Mac">
+<meta property="og:description" content="Make video calls glitch on purpose. Free and open source.">
 <meta property="og:url" content="https://devkunaltandon.github.io/hiccup/">
+<meta property="og:image" content="https://devkunaltandon.github.io/links/art/share-hiccup.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://devkunaltandon.github.io/hiccup/">
+<script>(d=>{d.classList.add("js",/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints<2?"is-mac":"not-mac")})(document.documentElement)</script>
+<link rel="preload" href="/links/art/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=1">
 <style>
-:root{color-scheme:light;--paper:#f5f2e9;--surface:#fffdf9;--text:#18263b;--muted:#4e5865;--line:#dcd9ce;--accent:#dafa83;--green:#218c52;--red:#df414b}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--text);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
-a:focus-visible{outline:3px solid #3968da;outline-offset:4px}
-.wrap{width:min(100% - 32px,740px);margin-inline:auto}
-.mast{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0}
-.brand{display:flex;align-items:center;gap:9px;font-weight:780;font-size:.91rem;text-decoration:none}
-.logo{display:grid;place-items:center;border-radius:9px;width:33px;height:33px;background:var(--accent);font-weight:850;font-size:.73rem}
-.back{font-size:.85rem;color:var(--muted);display:flex;align-items:center;min-height:44px;text-decoration:none}
-.hero{border-radius:23px;background:var(--text);color:white;padding:clamp(22px,6vw,38px)}
-.kicker{font-size:.73rem;letter-spacing:.09em;text-transform:uppercase;font-weight:800;color:var(--accent)}
-h1{font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.02;letter-spacing:-.05em;margin:10px 0 12px}
-.hero p{color:#dae2ed;margin:0 0 20px;max-width:34em}
-.buttons{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.download{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 18px;border-radius:11px;background:var(--accent);color:#18263b;font-weight:800;text-decoration:none}
-.source{color:#fff;display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:650}
-.meta{margin:16px 0 0!important;font-size:.83rem}
-h2{font-size:1.3rem;line-height:1.25;letter-spacing:-.025em;margin:0 0 12px}
-h3{font-size:1rem;margin:0 0 5px;line-height:1.4}
-section{margin-top:27px}
-p{margin:0 0 10px}
-.notice{border-radius:14px;padding:17px 19px;background:#fffbeb;border:1px solid #e7dca9;margin-top:16px}
-.notice strong{display:block;margin-bottom:4px}
-.notice p{font-size:.92rem;color:#514a36;margin:0}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:9px;counter-reset:step}
-.steps li{counter-increment:step;display:grid;grid-template-columns:29px minmax(0,1fr);gap:11px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:15px}
-.steps li:before{content:counter(step);width:29px;height:29px;display:grid;place-items:center;border-radius:50%;background:#e6ead5;color:#263f2c;font-size:.87rem;font-weight:850}
-.steps p{font-size:.91rem;color:var(--muted);margin:0}
-.steps p+p{margin-top:8px}
-.callout{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:17px 19px}
-.callout p{font-size:.91rem;color:var(--muted)}
-.callout p:last-child{margin-bottom:0}
-.menu-demo{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0 0}
-.status-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid #dadbd5;border-radius:6px;background:#fff;font-size:.82rem;font-weight:750;color:#202c3e}
-.dot{display:block;width:9px;height:9px;border-radius:50%;background:var(--green)}
-.dot.red{background:var(--red)}
-pre{margin:13px 0 0;background:#18263b;color:#ebf2fc;border-radius:9px;padding:14px;overflow:auto;font:13px/1.8 ui-monospace,SFMono-Regular,Menlo,monospace}
-footer{margin-top:30px;padding:18px 0 max(25px,env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--muted);font-size:.84rem;display:flex;gap:14px;flex-wrap:wrap}
-footer a{min-height:32px;display:flex;align-items:center}
-@media(max-width:460px){.wrap{width:calc(100% - 26px)}.hero{padding:23px 19px}.download{width:100%}.source{min-height:34px}.buttons{gap:4px}.steps li,.callout,.notice{padding:14px}.mast{padding:10px 0}}
+@view-transition{navigation:auto}
+body{--stage:var(--pink);--on:var(--ink);--name:hiccup}
+.demo{position:relative;border-radius:26px;background:var(--ink);padding:0 0 14px;overflow:hidden;width:100%;max-width:520px;justify-self:center}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:60px;padding:6px 8px 6px 18px;color:#c9d0f5;font-weight:600}
+.switch{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 16px;border:0;border-radius:13px;background:#fff;color:var(--ink);font-weight:750;cursor:pointer;transition:scale .16s var(--bounce)}.switch:active{scale:.93}
+.switch i{width:13px;height:13px;border-radius:50%;background:#218c52}.bad .switch i{background:#df414b}
+.view{position:relative;height:270px;margin:0 14px;border-radius:16px;background:#2a3679;overflow:hidden}
+.face{position:absolute;inset:0;background:#2a3679}.face i{position:absolute;left:50%;translate:-50% 0;background:var(--lime)}.face i:nth-child(1){width:84px;height:90px;border-radius:50%;top:44px}.face i:nth-child(2){width:196px;height:150px;border-radius:98px 98px 0 0;top:144px}
+.face i:nth-child(3){width:26px;height:9px;border-radius:5px;top:104px;background:var(--ink);animation:talk .42s ease-in-out infinite alternate}@keyframes talk{to{height:18px}}
+.tear{background:var(--blue);display:none}.tear i{background:var(--flame)}.bad .tear{display:block;animation:tear 2.6s steps(1) infinite}.bad .face i:nth-child(3){animation-play-state:paused}
+@keyframes tear{0%{clip-path:inset(20% 0 62% 0);translate:-14px 0}14%{clip-path:inset(50% 0 28% 0);translate:18px 0}24%{clip-path:inset(100% 0 0 0)}40%{clip-path:inset(10% 0 78% 0);translate:-9px 0}52%{clip-path:inset(60% 0 14% 0);translate:13px 0}66%{clip-path:inset(34% 0 48% 0);translate:-20px 0}80%{clip-path:inset(100% 0 0 0)}90%,100%{clip-path:inset(40% 0 40% 0);translate:15px 0}}
+.says{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--ink);border-radius:14px 14px 14px 3px;padding:8px 13px;font-weight:650;max-width:calc(100% - 24px)}
+@media(max-width:640px){.view{height:212px}.face i:nth-child(1){top:26px;width:70px;height:75px}.face i:nth-child(2){top:110px;width:166px}.face i:nth-child(3){top:76px}.demo{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.tear{clip-path:inset(38% 0 36% 0);translate:15px 0}}
 </style>
 </head>
-<body>
-<div class="wrap">
-<header class="mast">
-<a class="brand" href="/links/"><span class="logo" aria-hidden="true">KT</span>Think with Kunal</a>
-<a class="back" href="/links/?q=Hiccup">← All Hiccup links</a>
-</header>
-<main>
-<header class="hero">
-<span class="kicker">Free &amp; open source</span>
+<body class="has-dock">
+<header class="stage"><div class="wrap">
+<div class="mast"><a class="back" href="/links/"><svg viewBox="0 0 11 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2 2 9l7 7"/></svg><span class="logo" aria-hidden="true">KT</span>All links</a><button class="share" type="button" data-send><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>Share</button></div>
+<div class="hero"><div>
 <h1>Hiccup for Mac</h1>
-<p>A menu-bar app for simulating uneven audio and video delivery in supported calls.</p>
-<div class="buttons">
-<a class="download" href="https://github.com/devkunaltandon/hiccup/releases/latest/download/Hiccup-macOS.zip">↓ Download Hiccup (ZIP)</a>
-<a class="source" href="https://github.com/devkunaltandon/hiccup">View source on GitHub ↗</a>
+<p class="lead">Your video call glitches whenever you want it to. Click Hiccup in the menu bar to start, click again to stop.</p>
+<div class="acts">
+<a class="btn on-mac" data-main href="https://github.com/devkunaltandon/hiccup/releases/latest/download/Hiccup-macOS.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Download Hiccup</a>
+<button class="btn off-mac" type="button" data-send data-main><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span data-label>Send it to my Mac</span></button>
+<a class="link off-mac" href="https://github.com/devkunaltandon/hiccup/releases/latest/download/Hiccup-macOS.zip">Download the ZIP here</a>
+<a class="link on-mac" href="https://github.com/devkunaltandon/hiccup">See the source code</a>
 </div>
-<p class="meta">macOS 14.2 or later · Apple silicon and Intel Macs</p>
-</header>
-
-<aside class="notice" aria-label="macOS first-launch information">
-<strong>Read before opening</strong>
-<p>Hiccup is ad-hoc signed and has not been notarized by Apple. macOS may show a security alert when you first open the app. Download from the official GitHub release and proceed only if you trust the app and its source.</p>
-</aside>
-
-<section aria-labelledby="install">
-<h2 id="install">Install Hiccup</h2>
+<p class="meta">Free and open source. For macOS 14.2 or later, Apple silicon and Intel.</p>
+</div>
+<div class="demo bad" id="demo"><div class="bar"><span>Tap to try it</span><button class="switch" type="button" id="switch" role="switch" aria-checked="true" aria-label="Hiccup"><i></i><span aria-hidden="true">Hiccup ON</span></button></div>
+<div class="view" aria-hidden="true"><div class="face"><i></i><i></i><i></i></div><div class="face tear"><i></i><i></i><i></i></div><p class="says" id="says">Hello? Can you hear me?</p></div></div>
+</div>
+</div></header>
+<main class="wrap">
+<section class="tight" aria-labelledby="install"><h2 id="install">Install it on your Mac</h2>
+<aside class="note"><strong>Read this before opening it</strong>Hiccup is ad-hoc signed and has not been notarized by Apple. macOS may show a security alert when you first open the app. Download it from the official GitHub release, and proceed only if you trust the app and its source.</aside>
 <ol class="steps">
-<li><div><h3>Download and unzip</h3><p>On your Mac, click Download Hiccup above. Open Downloads in Finder and double-click <strong>Hiccup-macOS.zip</strong> to extract the app.</p></div></li>
-<li><div><h3>Move it to Applications</h3><p>Drag <strong>Hiccup.app</strong> into the Applications folder. Double-click Hiccup there to open it.</p></div></li>
-<li><div><h3>If Apple says it could not verify Hiccup</h3><p>You may see the message “Apple could not verify Hiccup is free of malware” and an option to move it to Bin. Dismiss the alert and continue to the next step if you trust the download.</p></div></li>
-<li><div><h3>Open Privacy &amp; Security</h3><p>Go to the <strong>Apple menu → System Settings → Privacy &amp; Security</strong>. Scroll down to the Security section and look for the Hiccup message and <strong>Open Anyway</strong>.</p><p>The option normally appears for about one hour after you attempt to open the app. <a href="https://support.apple.com/en-us/102445">Apple's official instructions ↗</a></p></div></li>
-<li><div><h3>Confirm and launch</h3><p>If the option is available and you choose to proceed, click <strong>Open Anyway</strong>. Authenticate if macOS asks, then confirm <strong>Open</strong> in the next prompt. Look for Hiccup in the top menu bar.</p></div></li>
+<li><h3>Download and unzip</h3><p>On your Mac, download the ZIP from this page. Open Downloads in Finder and double-click <strong>Hiccup-macOS.zip</strong>.</p></li>
+<li><h3>Move it to Applications</h3><p>Drag <strong>Hiccup.app</strong> into the Applications folder, then double-click it there.</p></li>
+<li><h3>If Apple says it could not verify Hiccup</h3><p>You may see the message “Apple could not verify Hiccup is free of malware” and an option to move it to Bin. Dismiss the alert and go on if you trust the download.</p></li>
+<li><h3>Open Privacy &amp; Security</h3><p>Go to <strong>Apple menu, System Settings, Privacy &amp; Security</strong>. Scroll down to Security, find the Hiccup message and choose <strong>Open Anyway</strong>. It normally appears for about one hour after you try to open the app. <a href="https://support.apple.com/en-us/102445">Apple’s official instructions</a>.</p></li>
+<li><h3>Confirm and open it</h3><p>Sign in if macOS asks, then confirm <strong>Open</strong>. Hiccup is now in the menu bar at the top of the screen.</p></li>
 </ol>
 </section>
-
-<section aria-labelledby="notvisible">
-<div class="callout">
-<h2 id="notvisible">Can't find Open Anyway?</h2>
-<p>Try opening Hiccup from Applications once more. Immediately return to System Settings → Privacy &amp; Security and scroll down. Some managed Macs restrict this option. Ask your administrator or use the source build below if permitted.</p>
-</div>
-</section>
-
-<section aria-labelledby="use">
-<h2 id="use">How to use it</h2>
-<div class="callout">
-<p>Click Hiccup in the top menu bar to toggle call degradation. It works as an enabled mode even before a supported call starts.</p>
-<div class="menu-demo">
-<span class="status-pill"><span class="dot" aria-hidden="true"></span>Hiccup OFF</span>
-<span class="status-pill"><span class="dot red" aria-hidden="true"></span>Hiccup ON</span>
-</div>
-<p style="margin-top:12px">Click again to turn it off. Hiccup briefly pauses the detected calling application; audio and video effects vary by client.</p>
-</div>
-</section>
-
-<section aria-labelledby="source">
-<h2 id="source">Prefer to build it yourself?</h2>
-<div class="callout">
-<p>Review the public MIT-licensed source code on <a href="https://github.com/devkunaltandon/hiccup">GitHub</a>. Install the Xcode Command Line Tools with <code>xcode-select --install</code> if needed, then run these commands in Terminal to build the app locally.</p>
-<pre><code>git clone https://github.com/devkunaltandon/hiccup.git
+<section class="tight" aria-labelledby="asks"><h2 id="asks">Good to know</h2><div class="asks">
+<details><summary>How do I use it in a call?</summary><div><p>Click Hiccup in the menu bar. It works as an enabled mode, even before a supported call starts. Click again to turn it off.</p><p>Hiccup briefly pauses the calling app it detects, so the effect on sound and picture varies from app to app.</p></div></details>
+<details><summary>I can’t find Open Anyway</summary><div><p>Open Hiccup from Applications once more, then go straight back to System Settings, Privacy &amp; Security and scroll down. Some managed Macs restrict this option. Ask your administrator, or build it from the source below if that is allowed.</p></div></details>
+<details><summary>Can I build it myself?</summary><div><p>Yes. The source is public on <a href="https://github.com/devkunaltandon/hiccup">GitHub</a> under the MIT license. If needed, first install the Xcode Command Line Tools with <code>xcode-select --install</code>. Then run this in Terminal:</p>
+<div class="sheet"><pre id="build">git clone https://github.com/devkunaltandon/hiccup.git
 cd hiccup
 ./build.sh
-open Hiccup.app</code></pre>
-</div>
-</section>
+open Hiccup.app</pre></div><div class="acts"><button class="btn" type="button" data-copy="build"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/></svg><span data-label>Copy commands</span></button></div></div></details>
+<details><summary>What changed in this version?</summary><div><p>The <a href="https://github.com/devkunaltandon/hiccup/releases/latest">latest release on GitHub</a> has the notes and the checksums.</p></div></details>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">More from the reels</h2><div class="rows">
+<a class="row" href="/games/"><span class="tile" aria-hidden="true"><img src="/links/art/wordtwist.jpg" alt="" width="52" height="52" loading="lazy"></span><span><strong>Three Android games</strong><span>Built with AI in 12 hours.</span></span></a>
+<a class="row" href="/game-build-prompt/"><span class="tile" aria-hidden="true" style="--tile:var(--lime)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5 2 10l4 5m8-10 4 5-4 5m-3-11-2 12"/></svg></span><span><strong>Game prompts</strong><span>Build, polish, test and release your own game.</span></span></a>
+<a class="row" href="/skills/adversarial-review/"><span class="tile" aria-hidden="true" style="--tile:#ffc9ae"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 5 5M6 8.6l1.8 1.8L11 7"/></svg></span><span><strong>Adversarial PR review</strong><span>Five angles on one pull request.</span></span></a>
+<a class="row" href="https://github.com/devkunaltandon/android-project-starter"><span class="tile" aria-hidden="true" style="--tile:#ffc9ae"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 8-4 8 4v8l-8 4-8-4V6Zm0 0 8 4 8-4m-8 4v8"/></svg></span><span><strong>Android project starter</strong><span>The template the games started from.</span></span></a>
+</div></section>
 </main>
-<footer>
-<a href="https://github.com/devkunaltandon/hiccup/releases/latest">Release notes &amp; checksums ↗</a>
-<a href="/links/">More from Think with Kunal ↗</a>
-</footer>
-</div>
+<footer><div class="wrap"><a href="/links/">Think with Kunal</a><a href="https://www.instagram.com/think_with_kunal/">Instagram</a><a href="https://github.com/devkunaltandon">GitHub</a></div></footer>
+<div class="dock"><button class="btn off-mac" type="button" data-send><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span data-label>Send it to my Mac</span></button><a class="btn on-mac" href="https://github.com/devkunaltandon/hiccup/releases/latest/download/Hiccup-macOS.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Download Hiccup</a></div>
+<script src="/assets/site.js?v=1"></script>
+<script>(()=>{const d=document.getElementById("demo"),s=document.getElementById("switch"),says=document.getElementById("says");
+s.addEventListener("click",()=>{const on=d.classList.toggle("bad");s.setAttribute("aria-checked",on);s.lastChild.textContent=on?"Hiccup ON":"Hiccup OFF";says.textContent=on?"Hello? Can you hear me?":"Ah, much better.";site.tick(on?[14,40,14]:8)})})()</script>
 </body>
 </html>
