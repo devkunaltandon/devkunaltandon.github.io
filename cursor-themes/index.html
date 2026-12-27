@@ -45,7 +45,7 @@ body{--stage:var(--night);--on:#fff;--name:cursor-themes}
 <button class="btn lime off-mac" type="button" data-send data-main><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span data-label>Send it to my Mac</span></button>
 <a class="link off-mac" href="CursorThemes-macOS.zip" download>Download the ZIP here (17 MB)</a>
 </div>
-<p class="meta">Free. Version 0.6.0, 17 MB, for macOS 14 or later, Apple silicon and Intel.</p>
+<p class="meta">Free. Version 0.6.1, 17 MB, for macOS 14 or later, Apple silicon and Intel.</p>
 </div>
 <video class="flames" src="/links/art/fire.mp4" poster="/links/art/fire.jpg" width="480" height="640" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
 </div>
@@ -71,7 +71,7 @@ body{--stage:var(--night);--on:#fff;--name:cursor-themes}
 <li><img src="ocean.jpg" width="480" height="300" loading="lazy" alt=""><span>Ocean</span></li>
 </ul></section>
 <section class="tight" aria-labelledby="install"><h2 id="install">Install it on your Mac</h2>
-<aside class="note"><strong>Read this before opening it</strong>Cursor Themes is ad-hoc signed and has not been notarized by Apple, so macOS shows a security alert when you first open it. Download it only from this page, and proceed only if you trust it.</aside>
+<aside class="note"><strong>Read this before opening it</strong>Cursor Themes has not been notarized by Apple, so macOS shows a security alert when you first open it. Download it only from this page, and proceed only if you trust it.</aside>
 <ol class="steps">
 <li><h3>Download and unzip</h3><p>On your Mac, download the ZIP from this page. Open Downloads in Finder and double-click <strong>CursorThemes-macOS.zip</strong>.</p></li>
 <li><h3>Move it to Applications</h3><p>Drag <strong>Cursor Themes.app</strong> into the Applications folder, then double-click it there.</p></li>
@@ -82,8 +82,8 @@ body{--stage:var(--night);--on:#fff;--name:cursor-themes}
 <section class="tight" aria-labelledby="asks"><h2 id="asks">Good to know</h2><div class="asks">
 <details><summary>How do I play with a toy?</summary><div><p>Choose one under <strong>Toys</strong> in the menu, then click or hold. Press <strong>Esc</strong> to stop. Your real windows and files are never touched; the damage is only drawn.</p></div></details>
 <details><summary>Why does it ask for Screen Recording?</summary><div><p>The toys play with a still picture of your windows. Allow it in System Settings when the app asks, then quit and reopen the app. Six toys, such as Crumple and Sand, need it. The others also work without it, less realistically.</p><p>The picture stays in memory only while you play. It is never saved or sent anywhere.</p></div></details>
-<details><summary>It asks for the permission again</summary><div><p>macOS may do that after an update. If the permission is already on, turn it off and on once.</p></div></details>
-<details><summary>How do I check my download?</summary><div><p>This is the SHA-256 of CursorThemes-macOS.zip, version 0.6.0:</p><div class="sheet"><pre id="sha">76c22f8b46a733eb1d4c5045777461d546a85913b64df5764e3d822e22d6e7bd</pre></div><div class="acts"><button class="btn" type="button" data-copy="sha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/></svg><span data-label>Copy the code</span></button></div></div></details>
+<details><summary>It asks for the permission again</summary><div><p>macOS can hold on to the permission of an older version, even while its switch looks on. This happens once if you had version 0.6.0. Quit Cursor Themes, run this in Terminal, then open the app and allow it again:</p><div class="sheet"><pre id="reset">tccutil reset ScreenCapture local.kunal.CursorThemes</pre></div><div class="acts"><button class="btn" type="button" data-copy="reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/></svg><span data-label>Copy the command</span></button></div></div></details>
+<details><summary>How do I check my download?</summary><div><p>This is the SHA-256 of CursorThemes-macOS.zip, version 0.6.1:</p><div class="sheet"><pre id="sha">ca04432b5f551f0e8698ec94c3a8f211448932bea77543f22c292063d627e5de</pre></div><div class="acts"><button class="btn" type="button" data-copy="sha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/></svg><span data-label>Copy the code</span></button></div></div></details>
 </div></section>
 <section aria-labelledby="more"><h2 id="more">More from the reels</h2><div class="rows">
 <a class="row" href="/hiccup/"><span class="tile" aria-hidden="true" style="--tile:var(--pink)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10h3l2-5 3 10 2.5-7 1.5 2h4"/></svg></span><span><strong>Hiccup for Mac</strong><span>Make video calls glitch on purpose.</span></span></a>
